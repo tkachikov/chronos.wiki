@@ -1,0 +1,6 @@
+# [Home](https://github.com/tkachikov/chronos/wiki)
+# [Installation](https://github.com/tkachikov/chronos/wiki/Installation)
+## [Default](https://github.com/tkachikov/chronos/wiki/Authorization#default)
+## [Auth](https://github.com/tkachikov/chronos/wiki/Authorization#default)
+## [Custom](https://github.com/tkachikov/chronos/wiki/Authorization#default)
+# [Authorization](https://github.com/tkachikov/chronos/wiki/Authorization)
