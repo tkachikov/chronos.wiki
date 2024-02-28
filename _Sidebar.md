@@ -5,3 +5,8 @@
   ### - [Auth](https://github.com/tkachikov/chronos/wiki/Authorization#default)
   ### - [Custom](https://github.com/tkachikov/chronos/wiki/Authorization#default)
 ## 4. [Usage](https://github.com/tkachikov/chronos/wiki/Usage)
+  ### - [Manual run](https://github.com/tkachikov/chronos/wiki/Usage#manual-run)
+  ### - [Schedule run](https://github.com/tkachikov/chronos/wiki/Usage#schedule-run)
+  ### - [Your commands](https://github.com/tkachikov/chronos/wiki/Usage#your-commands)
+  ### - [Logs](https://github.com/tkachikov/chronos/wiki/Usage#logs)
+  ### - [Off runs](https://github.com/tkachikov/chronos/wiki/Usage#off-runs)
