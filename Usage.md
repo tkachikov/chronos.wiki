@@ -55,5 +55,37 @@ After run, logs will be displayed on the command page.
 
 # Off runs
 
+Runs for manual and from scheduler can be off with use attributes in commands. Chronos has 2 attributes:
+1. notRunInManual - for off run from web-interface.
+2. notRunInSchedule - for off run from Laravel Scheduler.
 
+For off run manuals set attribute `notRunInManual` in command:
 
+```php
+#[notRunInManual]
+class MyFirstCommand extends Command
+{
+  // ...
+}
+```
+
+For off run from scheduler set attribute `notRunInSchedule` in command:
+
+```php
+#[notRunInSchedule]
+class MyFirstCommand extends Command
+{
+  // ...
+}
+```
+
+You can off both launch options:
+
+```php
+#[notRunInManual]
+#[notRunInSchedule]
+class MyFirstCommand extends Command
+{
+  // ...
+}
+```
