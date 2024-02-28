@@ -4,3 +4,4 @@
   ### - [Default](https://github.com/tkachikov/chronos/wiki/Authorization#default)
   ### - [Auth](https://github.com/tkachikov/chronos/wiki/Authorization#default)
   ### - [Custom](https://github.com/tkachikov/chronos/wiki/Authorization#default)
+## 4. [Usage](https://github.com/tkachikov/chronos/wiki/Usage)
